@@ -37,8 +37,9 @@ _Click on the arrow to show the answer_
    EssentialsX will break if you have mods that adds blocks/items. This is not an issue with us (happens on Forge hybrids too) You will have to use our build of EssentialsX instead: <a href="https://cardboardpowered.org/essentialsx/">https://cardboardpowered.org/essentialsx/</a>
 </details>
 <details> 
-  <summary>Is there a test server for a demonstration?</summary>
-  Why, Yes there is: bukkitfabric.apexmc.co
+  <summary>Is there a test server for a demonstration?</summary><br>
+  Why, Yes there is: bukkitfabric.apexmc.co<br>
+  Read-only access to the Apex Panel can be found <a href="https://bit.ly/BukkitFabricTestServerFiles">here.</a><br><br>
 </details>
 <details> 
   <summary>Does (insert mod) work?</summary>
