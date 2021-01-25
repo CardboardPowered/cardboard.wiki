@@ -5,8 +5,7 @@ _Click on the arrow to show the answer_
 
 <details> 
   <summary>How to install mod?</summary>
-   To install place the mod's jar into the mods folder of a fabric server,
-   Plugins will go in the plugins folder.
+    <img src="https://i.imgur.com/YqQb8vk.png">
 </details>
 <details> 
   <summary>What Minecraft version is supported?</summary>
