@@ -9,20 +9,12 @@ _Click on the arrow to show the answer_
 </details>
 <details> 
   <summary>What Minecraft version is supported?</summary>
-   Only 1.16.4 & 1.16.5 are supported
-</details>
-<details> 
-  <summary>What about 1.17 snapshots?</summary>
-   1.17 will not be supported untill 1.17-pre3
+   Only 1.16.4, 1.16.5, and 1.17.1 are supported
 </details>
 <details> 
   <summary>Is this mod stable?</summary>
    No, this mod is currently "Use at your own risk".
    See the two pinned issues on Github for the progress. This is where the completed percentage comes from.
-</details>
-<details> 
-  <summary>Why do Nether/End reset after I remove this mod?</summary>
-  Bukkit moves the Nether/End to separate folders, move them back if you remove the mod.
 </details>
 <details> 
   <summary>Will Spigot/Paper plugins work?</summary>
@@ -42,6 +34,6 @@ _Click on the arrow to show the answer_
   Read-only access to the Apex Panel can be found <a href="https://bit.ly/BukkitFabricTestServerFiles">here.</a><br><br>
 </details>
 <details> 
-  <summary>Does (insert mod) work?</summary>
+  <summary>Does (insert plugin) work?</summary>
   -Test it, if it works, great, notify a mod on Discord and they’ll add it into #known-working, if not, report it on GitHub and mention is in #known-issues
 </details>
