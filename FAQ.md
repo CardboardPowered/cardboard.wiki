@@ -18,7 +18,7 @@ _Click on the arrow to show the answer_
 </details>
 <details> 
   <summary>Will Spigot/Paper plugins work?</summary>
-  Yes, plugins made for derivatives of CraftBukkit will work.
+  Yes, plugins made for derivatives of CraftBukkit will work; However, some events are still unimplemented.
 </details>
 <details> 
   <summary>I have an error, how to report it?</summary>
