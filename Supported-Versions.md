@@ -1,0 +1,19 @@
+
+Fabric version chart:
+| Supported| Minecraft      | Git Branch | Download     |
+|----------|----------------|------------|----------------------|
+| &#x2705; | Fabric 1.21.4  | ver/1.21.4   | [View Downloads](https://cardboardpowered.org/download/)
+| &#x2705; | Fabric 1.21.1  | ver/1.21   | [View Downloads](https://cardboardpowered.org/download/)
+| &#x274C; | Fabric 1.20.6  | ver/1.20.6 | [View Downloads](https://cardboardpowered.org/download/)
+| &#x274C; | Fabric 1.20.4  | ver/1.20.4 | [View Downloads](https://cardboardpowered.org/download/)
+| &#x2705; | Fabric 1.20.1  | ver/1.20   | [View Downloads](https://cardboardpowered.org/download/)     |
+| &#x274C; | Fabric 1.19.4  | ver/1.19.4 | [View Downloads](https://cardboardpowered.org/download/)     |
+| &#x274C; | Fabric 1.19.2  | ver/1.19.2 | [View Downloads](https://cardboardpowered.org/download/)     |
+| &#x274C; | Fabric 1.18.2  | ver/1.18.2 | [View Downloads](https://cardboardpowered.org/download/)     |
+| &#x274C; | 1.17 / 1.18.1  | N/A        | [View Downloads](https://cardboardpowered.org/download/)     |
+| &#x274C; | <= 1.16.5      | ver/1.16.5 | [View Downloads](https://cardboardpowered.org/download#1.16) |
+
+# Apex Hosting 
+This project is partnered with ApexHosting! Join our test server, `cardboardmod.apexmc.co:25666`, or get a Minecraft server by clicking on the banner below:
+
+[![Apex Hosting](https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png)](https://billing.apexminecrafthosting.com/aff.php?aff=3548)
