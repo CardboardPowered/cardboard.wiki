@@ -9,7 +9,7 @@ _Click on the arrow to show the answer_
 </details>
 <details> 
   <summary>What Minecraft version is supported?</summary>
-   Only 1.16.4, 1.16.5, and 1.17.1 are supported
+   1.21.1 & 1.21.4
 </details>
 <details> 
   <summary>Is this mod stable?</summary>
