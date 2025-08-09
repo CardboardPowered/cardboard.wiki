@@ -2,6 +2,7 @@
 Fabric version chart:
 | Supported| Minecraft      | Git Branch | Development Status |
 |----------|----------------|------------|--------------------|
+|          | Fabric 1.21.8  | ver/1.21.8 | Work In Progress   |
 | &#x2705; | Fabric 1.21.4  | ver/1.21.4 | Active             |
 | &#x2705; | Fabric 1.21.1  | ver/1.21   | Low Priority       |
 | &#x274C; | Fabric 1.20.6  | ver/1.20.6 |                    |
