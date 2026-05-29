@@ -7,10 +7,12 @@ _**Note:** Versions other than latest may not receive as active support as lates
 | Supported| Minecraft      | Git Branch   | Development Status |
 |----------|----------------|--------------|--------------------|
 | &#x274C; | Snapshots      | ver/snapshot | Snapshot Testing   |
+| &#x274C; | 26.1 - Testing | devtest      | Active             |
+| &#x2705; | Fabric 26.1    | ver/26.1     | Active             |
 | &#x2705; | Fabric 1.21.11 | ver/1.21.11  | Active             |
-| &#x2705; | Fabric 1.21.10 | ver/1.21.10  | Active             |
-| &#x2705; | Fabric 1.21.8  | ver/1.21.8   | Low                |
-| &#x2705; | Fabric 1.21.4  | ver/1.21.4   | Low                |
+| &#x274C; | Fabric 1.21.10 | ver/1.21.10  |                    |
+| &#x274C; | Fabric 1.21.8  | ver/1.21.8   |                    |
+| &#x274C; | Fabric 1.21.4  | ver/1.21.4   |                    |
 | &#x2705; | Fabric 1.21.1  | ver/1.21     | Low Priority       |
 | &#x274C; | Fabric 1.20.6  | ver/1.20.6   |                    |
 | &#x274C; | Fabric 1.20.4  | ver/1.20.4   |                    |
