@@ -1,1 +1,1 @@
-Copyright &copy; 2020-2021 CardboardPowererd.org
+Copyright &copy; 2020-2026 CardboardPowered.org
