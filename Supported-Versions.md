@@ -1,3 +1,4 @@
+[![Apex Hosting](https://cdn.apexminecrafthosting.com/img/theme/apex-hosting-mobile.png)](https://billing.apexminecrafthosting.com/aff.php?aff=3548)
 
 Fabric version chart:
 (Updated more than repo's README)
