@@ -8,15 +8,16 @@ Fabric version chart:
 _**Note:** Versions other than latest may not receive as active support as latest._
 | Supported         | Minecraft      | Git Branch   | Development Status |
 |-------------------|----------------|--------------|--------------------|
-| &#x2705; &#x26A0; | Fabric 26.1    | ver/26.1     | Active. WIP.       |
+| &#x26A0;          | Fabric 26.2    | ver/26.2     | WIP.               |
+| &#x2705;          | Fabric 26.1.2  | ver/26.1     | Active.            |
 | &#x2705;          | Fabric 1.21.11 | ver/1.21.11  | Active             |
 | &#x274C;          | Fabric 1.21.10 | ver/1.21.10  |                    |
 | &#x274C;          | Fabric 1.21.8  | ver/1.21.8   |                    |
 | &#x274C;          | Fabric 1.21.4  | ver/1.21.4   |                    |
-| &#x2705; &#x26A0; | Fabric 1.21.1  | ver/1.21     | &#x26A0; Low Priority       |
+| &#x2705; &#x26A0; | Fabric 1.21.1  | ver/1.21     | &#x26A0; Low Priority;<br>Pull Requests still Accepted       |
 | &#x274C;          | Fabric 1.20.6  | ver/1.20.6   |                    |
 | &#x274C;          | Fabric 1.20.4  | ver/1.20.4   |                    |
-| &#x2705; &#x26A0; | Fabric 1.20.1  | ver/1.20     | &#x26A0; Low Priority       |
+| &#x2705; &#x26A0; | Fabric 1.20.1  | ver/1.20     | &#x26A0; Low Priority;<br>Pull Requests still Accepted  |
 | &#x274C;          | Fabric 1.19.4  | ver/1.19.4   |                    |
 | &#x274C;          | Fabric 1.19.2  | ver/1.19.2   |                    |
 | &#x274C;          | Fabric 1.18.2  | ver/1.18.2   |                    |
