@@ -26,10 +26,10 @@ _**Note:** Versions other than latest may not receive as active support as lates
 
 Other:
 
-| Supported         | Minecraft      | Git Branch     | Development Status |
-|-------------------|----------------|----------------|--------------------|
-| &#x274C;          | *Snapshots*    | *ver/snapshot* | Snapshot Testing   |
-| &#x274C;          | Fabric 26.1    | devtest        | Experimental Testing  |
+| Supported         | Minecraft      | Git Branch     | Development Status    |
+|-------------------|----------------|----------------|-----------------------|
+| &#x274C;          | *Snapshots*    | *ver/snapshot* | Snapshot Testing      |
+| &#x274C;          |                | devtest        | Experimental Testing  |
 
 
 [View Downloads](https://cardboardpowered.org/download/)
