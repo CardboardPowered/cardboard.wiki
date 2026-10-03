@@ -8,7 +8,7 @@ Fabric version chart:
 _**Note:** Versions other than latest may not receive as active support as latest._
 | Supported         | Minecraft      | Git Branch   | Development Status |
 |-------------------|----------------|--------------|--------------------|
-| &#x26A0;          | Fabric 26.2    | ver/26.2     | WIP.               |
+| &#x26A0;          | Fabric 26.3    | ver/26.3     | WIP.               |
 | &#x2705;          | Fabric 26.1.2  | ver/26.1     | Active.            |
 | &#x2705;          | Fabric 1.21.11 | ver/1.21.11  | Active             |
 | &#x274C;          | Fabric 1.21.10 | ver/1.21.10  |                    |
